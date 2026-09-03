@@ -1,0 +1,48 @@
+.notification {
+  display: flex;
+  gap: 15px;
+  padding: 16px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  align-items: flex-start;
+}
+
+.notification img:first-child {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.notification span {
+  color: #5e6778;
+  line-height: 1.5;
+}
+
+.notification p {
+  color: #939cad;
+  margin-top: 5px;
+}
+
+.post {
+  font-weight: 700;
+  color: #5e6778;
+}
+
+.group-name {
+  font-weight: 800;
+  color: #0a327b;
+}
+
+.read {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: red;
+  display: inline-block;
+  margin-left: 6px;
+}
+
+.unread {
+  background-color: #f7fafd;
+}
